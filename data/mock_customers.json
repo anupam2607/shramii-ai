@@ -1,0 +1,86 @@
+[
+  {
+    "id": "C01",
+    "name": "Nisha Iyer",
+    "phone": "MOCK-C01",
+    "address": "12, Lotus Enclave, Kalpanagar (fictional)"
+  },
+  {
+    "id": "C02",
+    "name": "Kabir Das",
+    "phone": "MOCK-C02",
+    "address": "13, Saffron Enclave, Kalpanagar (fictional)"
+  },
+  {
+    "id": "C03",
+    "name": "Seema Kapoor",
+    "phone": "MOCK-C03",
+    "address": "14, Aster Enclave, Kalpanagar (fictional)"
+  },
+  {
+    "id": "C04",
+    "name": "Manish Roy",
+    "phone": "MOCK-C04",
+    "address": "15, Malabar Enclave, Kalpanagar (fictional)"
+  },
+  {
+    "id": "C05",
+    "name": "Priya Joshi",
+    "phone": "MOCK-C05",
+    "address": "16, Jasmine Enclave, Kalpanagar (fictional)"
+  },
+  {
+    "id": "C06",
+    "name": "Dev Arora",
+    "phone": "MOCK-C06",
+    "address": "17, Mango Enclave, Kalpanagar (fictional)"
+  },
+  {
+    "id": "C07",
+    "name": "Asha Rao",
+    "phone": "MOCK-C07",
+    "address": "18, Breeze Enclave, Kalpanagar (fictional)"
+  },
+  {
+    "id": "C08",
+    "name": "Adil Sen",
+    "phone": "MOCK-C08",
+    "address": "19, Peacock Enclave, Kalpanagar (fictional)"
+  },
+  {
+    "id": "C09",
+    "name": "Meera Pillai",
+    "phone": "MOCK-C09",
+    "address": "20, Cedar Enclave, Kalpanagar (fictional)"
+  },
+  {
+    "id": "C10",
+    "name": "Ravi Shah",
+    "phone": "MOCK-C10",
+    "address": "21, Maple Enclave, Kalpanagar (fictional)"
+  },
+  {
+    "id": "C11",
+    "name": "Lata Nair",
+    "phone": "MOCK-C11",
+    "address": "22, Amber Enclave, Kalpanagar (fictional)"
+  },
+  {
+    "id": "C12",
+    "name": "Vihaan Jain",
+    "phone": "MOCK-C12",
+    "address": "23, Dawn Enclave, Kalpanagar (fictional)"
+  },
+  {
+    "id": "C13",
+    "name": "Ira Bose",
+    "phone": "MOCK-C13",
+    "address": "24, Pine Enclave, Kalpanagar (fictional)"
+  },
+  {
+    "id": "C14",
+    "name": "Amar Bhat",
+    "phone": "MOCK-C14",
+    "address": "25, Willow Enclave, Kalpanagar (fictional)"
+  }
+]

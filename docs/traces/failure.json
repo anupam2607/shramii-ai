@@ -1,0 +1,100 @@
+{
+  "capture": "LangSmith SDK local RunTree export, selected fields only",
+  "langsmith_version": "0.18.3",
+  "llm_provider": "offline",
+  "hosted": false,
+  "root": {
+    "id": "01a2be40-a558-7b3a-87a2-0e63be7ca89a",
+    "trace_id": "01a2be40-a558-7b3a-87a2-0e63be7ca89a",
+    "parent_run_id": null,
+    "name": "Shramii • provider failure after retries",
+    "run_type": "chain",
+    "start_time": "2026-12-28T20:03:57.400855+00:00",
+    "end_time": "2026-12-28T20:03:57.406320+00:00",
+    "inputs": {},
+    "outputs": {},
+    "error": "ProviderFailure('Model failed twice (TimeoutError)')",
+    "child_runs": [
+      {
+        "id": "01a2be40-a558-7f39-ae8b-e0161c9adc72",
+        "trace_id": "01a2be40-a558-7b3a-87a2-0e63be7ca89a",
+        "parent_run_id": "01a2be40-a558-7b3a-87a2-0e63be7ca89a",
+        "name": "validated model call",
+        "run_type": "chain",
+        "start_time": "2026-12-28T20:03:57.400855+00:00",
+        "end_time": "2026-12-28T20:03:57.405732+00:00",
+        "inputs": {
+          "text": "Fridge not cooling"
+        },
+        "outputs": {},
+        "error": "ProviderFailure('Model failed twice (TimeoutError)')",
+        "child_runs": [
+          {
+            "id": "01a2be40-a559-70d3-a5d2-61cfdf450f52",
+            "trace_id": "01a2be40-a558-7b3a-87a2-0e63be7ca89a",
+            "parent_run_id": "01a2be40-a558-7f39-ae8b-e0161c9adc72",
+            "name": "model attempt",
+            "run_type": "chain",
+            "start_time": "2026-12-28T20:03:57.401359+00:00",
+            "end_time": "2026-12-28T20:03:57.403575+00:00",
+            "inputs": {
+              "text": "Fridge not cooling",
+              "number": 1
+            },
+            "outputs": {},
+            "error": "TimeoutError('Controlled provider timeout for trace demonstration')",
+            "child_runs": [
+              {
+                "id": "01a2be40-a559-7314-b1ca-3715a84fa73e",
+                "trace_id": "01a2be40-a558-7b3a-87a2-0e63be7ca89a",
+                "parent_run_id": "01a2be40-a559-70d3-a5d2-61cfdf450f52",
+                "name": "timeout",
+                "run_type": "chain",
+                "start_time": "2026-12-28T20:03:57.401359+00:00",
+                "end_time": "2026-12-28T20:03:57.402991+00:00",
+                "inputs": {
+                  "text": "Fridge not cooling"
+                },
+                "outputs": {},
+                "error": "TimeoutError('Controlled provider timeout for trace demonstration')",
+                "child_runs": []
+              }
+            ]
+          },
+          {
+            "id": "01a2be40-a55c-7665-b435-ab7947a6c79a",
+            "trace_id": "01a2be40-a558-7b3a-87a2-0e63be7ca89a",
+            "parent_run_id": "01a2be40-a558-7f39-ae8b-e0161c9adc72",
+            "name": "model attempt",
+            "run_type": "chain",
+            "start_time": "2026-12-28T20:03:57.404114+00:00",
+            "end_time": "2026-12-28T20:03:57.405199+00:00",
+            "inputs": {
+              "text": "Fridge not cooling",
+              "number": 2
+            },
+            "outputs": {},
+            "error": "TimeoutError('Controlled provider timeout for trace demonstration')",
+            "child_runs": [
+              {
+                "id": "01a2be40-a55c-77c6-9359-d3dae5fb42c2",
+                "trace_id": "01a2be40-a558-7b3a-87a2-0e63be7ca89a",
+                "parent_run_id": "01a2be40-a55c-7665-b435-ab7947a6c79a",
+                "name": "timeout",
+                "run_type": "chain",
+                "start_time": "2026-12-28T20:03:57.404114+00:00",
+                "end_time": "2026-12-28T20:03:57.404633+00:00",
+                "inputs": {
+                  "text": "Fridge not cooling"
+                },
+                "outputs": {},
+                "error": "TimeoutError('Controlled provider timeout for trace demonstration')",
+                "child_runs": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

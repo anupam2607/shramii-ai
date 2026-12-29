@@ -1,0 +1,62 @@
+[
+  {
+    "customer": "C01",
+    "technician": "T01",
+    "slot": 0,
+    "appliance": "refrigerator"
+  },
+  {
+    "customer": "C02",
+    "technician": "T02",
+    "slot": 0,
+    "appliance": "washing machine"
+  },
+  {
+    "customer": "C03",
+    "technician": "T03",
+    "slot": 0,
+    "appliance": "air conditioner"
+  },
+  {
+    "customer": "C04",
+    "technician": "T01",
+    "slot": 1,
+    "appliance": "microwave"
+  },
+  {
+    "customer": "C05",
+    "technician": "T02",
+    "slot": 1,
+    "appliance": "water purifier"
+  },
+  {
+    "customer": "C06",
+    "technician": "T03",
+    "slot": 1,
+    "appliance": "microwave"
+  },
+  {
+    "customer": "C07",
+    "technician": "T01",
+    "slot": 2,
+    "appliance": "air conditioner"
+  },
+  {
+    "customer": "C08",
+    "technician": "T02",
+    "slot": 2,
+    "appliance": "washing machine"
+  },
+  {
+    "customer": "C09",
+    "technician": "T01",
+    "slot": 3,
+    "appliance": "refrigerator"
+  },
+  {
+    "customer": "C10",
+    "technician": "T03",
+    "slot": 2,
+    "appliance": "water purifier"
+  }
+]

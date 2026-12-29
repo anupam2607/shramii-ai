@@ -1,0 +1,42 @@
+---
+config:
+  flowchart:
+    curve: linear
+---
+graph TD;
+	__start__([<p>__start__</p>]):::first
+	calling(calling)
+	detail(detail)
+	decision(decision)
+	schedule(schedule)
+	faq(faq)
+	customer(customer)
+	human(human)
+	__end__([<p>__end__</p>]):::last
+	__start__ --> calling;
+	calling -. &nbsp;end&nbsp; .-> __end__;
+	calling -.-> customer;
+	calling -.-> decision;
+	calling -.-> detail;
+	calling -.-> faq;
+	calling -.-> human;
+	customer --> calling;
+	decision -. &nbsp;end&nbsp; .-> __end__;
+	decision -.-> human;
+	decision -.-> schedule;
+	detail -. &nbsp;end&nbsp; .-> __end__;
+	detail -.-> customer;
+	detail -.-> decision;
+	detail -.-> human;
+	faq -.-> customer;
+	faq -.-> human;
+	human -. &nbsp;end&nbsp; .-> __end__;
+	human -.-> calling;
+	human -.-> customer;
+	human -.-> decision;
+	schedule -. &nbsp;end&nbsp; .-> __end__;
+	schedule -.-> customer;
+	schedule -.-> human;
+	classDef default fill:#f2f0ff,line-height:1.2
+	classDef first fill-opacity:0
+	classDef last fill:#bfb6fc

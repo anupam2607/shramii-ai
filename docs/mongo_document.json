@@ -1,0 +1,52 @@
+{
+  "_id": "20261229-V07-case-1",
+  "visit_id": "20261229-V07",
+  "thread_id": "20261229-V07",
+  "customer_id": "C07",
+  "trace_id": null,
+  "created_at": {
+    "$date": "2026-12-28T18:01:54.122Z"
+  },
+  "route": [
+    "customer",
+    "calling",
+    "faq"
+  ],
+  "requires_human": true,
+  "handoff_reason": "FAQ does not resolve the question.",
+  "decision_reason": "FAQ does not resolve the question.",
+  "final_status": "human_review",
+  "urgency": "normal",
+  "resolution": null,
+  "faq": {
+    "answer": "The mock visit fee is INR 200 and includes inspection. It is not a final repair quote. Parts and labour require a separate estimate after inspection. The final repair cost is unavailable. I will refer this to a human.",
+    "sources": [
+      "pricing.md#visit-and-inspection-fees"
+    ],
+    "evidence": [
+      {
+        "score": 0.87367,
+        "title": "Visit and inspection fees",
+        "answer": "The mock visit fee is INR 200 and includes inspection. It is not a final repair quote. Parts and labour require a separate estimate after inspection.",
+        "source": "pricing.md#visit-and-inspection-fees"
+      },
+      {
+        "score": 0.81416,
+        "title": "Appliance coverage",
+        "answer": "We service refrigerators, washing machines, air conditioners, microwaves and water purifiers.",
+        "source": "faq.md#appliance-coverage"
+      },
+      {
+        "score": 0.79657,
+        "title": "Warranty",
+        "answer": "Keep the invoice for a warranty review by support. Coverage depends on the manufacturer's terms.",
+        "source": "faq.md#warranty"
+      }
+    ],
+    "fallback": true,
+    "question": "How much will the repair cost?",
+    "threshold": 0.81
+  },
+  "assigned_technician": "T01",
+  "handoff_id": 3
+}

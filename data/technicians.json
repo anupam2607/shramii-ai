@@ -1,0 +1,47 @@
+[
+  {
+    "id": "T01",
+    "name": "Neel Patil",
+    "skills": [
+      "refrigerator",
+      "air conditioner",
+      "microwave"
+    ],
+    "available": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "id": "T02",
+    "name": "Sana Khan",
+    "skills": [
+      "washing machine",
+      "water purifier",
+      "refrigerator"
+    ],
+    "available": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "id": "T03",
+    "name": "Karan Bose",
+    "skills": [
+      "air conditioner",
+      "microwave",
+      "water purifier"
+    ],
+    "available": [
+      0,
+      1,
+      2,
+      3
+    ]
+  }
+]

@@ -1,0 +1,36 @@
+[
+  {
+    "customer": "C11",
+    "rank": 1,
+    "appliance": "washing machine",
+    "accepted_slots": [
+      2,
+      3
+    ]
+  },
+  {
+    "customer": "C12",
+    "rank": 2,
+    "appliance": "water purifier",
+    "accepted_slots": [
+      1,
+      2
+    ]
+  },
+  {
+    "customer": "C13",
+    "rank": 3,
+    "appliance": "microwave",
+    "accepted_slots": []
+  },
+  {
+    "customer": "C14",
+    "rank": 4,
+    "appliance": "air conditioner",
+    "accepted_slots": [
+      0,
+      2,
+      3
+    ]
+  }
+]

@@ -1,0 +1,11 @@
+technician_id,technician,slot,visit_id,customer,appliance,status,reason
+T01,Neel Patil,09:00-11:00,20261229-V01,Nisha Iyer,refrigerator,booked,Original booking with a qualified technician.
+T01,Neel Patil,11:00-13:00,20261229-V04,Manish Roy,microwave,review,Original booking with a qualified technician.
+T01,Neel Patil,14:00-16:00,20261229-V07,Asha Rao,air conditioner,review,Original booking with a qualified technician.
+T01,Neel Patil,16:00-18:00,20261229-V09,Meera Pillai,refrigerator,confirmed,T01 is qualified for refrigerator and available at the agreed 16:00-18:00 window.
+T02,Sana Khan,09:00-11:00,20261229-V02,Kabir Das,washing machine,booked,Original booking with a qualified technician.
+T02,Sana Khan,11:00-13:00,20261229-V05,Priya Joshi,water purifier,clarifying,Original booking with a qualified technician.
+T02,Sana Khan,14:00-16:00,20261229-V08,Adil Sen,washing machine,booked,Original booking with a qualified technician.
+T03,Karan Bose,09:00-11:00,20261229-V03,Seema Kapoor,air conditioner,clarifying,Original booking with a qualified technician.
+T03,Karan Bose,11:00-13:00,20261229-V06,Dev Arora,microwave,booked,Original booking with a qualified technician.
+T03,Karan Bose,14:00-16:00,20261229-W02,Vihaan Jain,water purifier,replacement,FIFO rank 2 accepted 14:00-16:00 and T03 has the required skill.

@@ -1,0 +1,1148 @@
+{
+  "capture": "LangSmith SDK local RunTree export, selected fields only",
+  "langsmith_version": "0.18.3",
+  "llm_provider": "offline",
+  "hosted": false,
+  "root": {
+    "id": "01a2be40-a446-7ce4-8366-1379517611d9",
+    "trace_id": "01a2be40-a446-7ce4-8366-1379517611d9",
+    "parent_run_id": null,
+    "name": "Shramii • confirmation",
+    "run_type": "chain",
+    "start_time": "2026-12-28T20:03:57.126693+00:00",
+    "end_time": "2026-12-28T20:03:57.400855+00:00",
+    "inputs": {},
+    "outputs": {
+      "visit_id": "20261230-V09",
+      "appliance": "refrigerator",
+      "call_status": "answered",
+      "customer_intent": "confirm",
+      "preferred_time_slot": "16:00-18:00",
+      "urgency": "normal",
+      "validation_errors": [],
+      "assigned_technician": "T01",
+      "final_status": "confirmed",
+      "decision_reason": "T01 is qualified for refrigerator and available at the agreed 16:00-18:00 window.",
+      "kind": "respond",
+      "input": "Fridge not cooling, near Lotus Gate, 16:00-18:00",
+      "route": [
+        "customer",
+        "calling",
+        "detail",
+        "decision",
+        "schedule"
+      ],
+      "target": "end",
+      "reply": "Your visit is confirmed. Window 16:00-18:00.",
+      "stage": "details",
+      "appointment_status": "confirmed",
+      "booking": {
+        "technician_id": "T01",
+        "slot": "16:00-18:00"
+      }
+    },
+    "error": null,
+    "child_runs": [
+      {
+        "id": "01a2be40-a446-7f72-aa66-295acf4b94e1",
+        "trace_id": "01a2be40-a446-7ce4-8366-1379517611d9",
+        "parent_run_id": "01a2be40-a446-7ce4-8366-1379517611d9",
+        "name": "repair turn",
+        "run_type": "chain",
+        "start_time": "2026-12-28T20:03:57.126693+00:00",
+        "end_time": "2026-12-28T20:03:57.251109+00:00",
+        "inputs": {
+          "visit": "20261230-V09",
+          "kind": "start",
+          "text": null,
+          "after": null
+        },
+        "outputs": {
+          "visit_id": "20261230-V09",
+          "appliance": "refrigerator",
+          "call_status": "ringing",
+          "customer_intent": "unknown",
+          "preferred_time_slot": null,
+          "urgency": "normal",
+          "validation_errors": [],
+          "assigned_technician": "T01",
+          "final_status": "awaiting_key",
+          "decision_reason": "Simulation opened.",
+          "kind": "start",
+          "input": null,
+          "route": [
+            "calling"
+          ],
+          "target": "customer",
+          "reply": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+          "stage": "key",
+          "appointment_status": "confirmed",
+          "booking": {
+            "technician_id": "T01",
+            "slot": "16:00-18:00"
+          }
+        },
+        "error": null,
+        "child_runs": [
+          {
+            "id": "01a2be40-a47b-776f-9e3f-ba86c5b60989",
+            "trace_id": "01a2be40-a446-7ce4-8366-1379517611d9",
+            "parent_run_id": "01a2be40-a446-7f72-aa66-295acf4b94e1",
+            "name": "Repair visit",
+            "run_type": "chain",
+            "start_time": "2026-12-28T20:03:57.179217+00:00",
+            "end_time": "2026-12-28T20:03:57.215614+00:00",
+            "inputs": {
+              "visit_id": "20261230-V09",
+              "appliance": "refrigerator",
+              "assigned_technician": "T01",
+              "customer_intent": "unknown",
+              "validation_errors": [],
+              "urgency": "normal",
+              "route": [],
+              "kind": "start",
+              "input": null,
+              "stage": "key",
+              "preferred_time_slot": null
+            },
+            "outputs": {
+              "visit_id": "20261230-V09",
+              "appliance": "refrigerator",
+              "call_status": "ringing",
+              "customer_intent": "unknown",
+              "preferred_time_slot": null,
+              "urgency": "normal",
+              "validation_errors": [],
+              "assigned_technician": "T01",
+              "final_status": "awaiting_key",
+              "decision_reason": "Simulation opened.",
+              "kind": "start",
+              "input": null,
+              "route": [
+                "calling"
+              ],
+              "target": "customer",
+              "reply": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+              "stage": "key"
+            },
+            "error": null,
+            "child_runs": [
+              {
+                "id": "01a2be40-a495-753b-8956-40ba213d2334",
+                "trace_id": "01a2be40-a446-7ce4-8366-1379517611d9",
+                "parent_run_id": "01a2be40-a47b-776f-9e3f-ba86c5b60989",
+                "name": "calling",
+                "run_type": "chain",
+                "start_time": "2026-12-28T20:03:57.205773+00:00",
+                "end_time": "2026-12-28T20:03:57.206364+00:00",
+                "inputs": {
+                  "visit_id": "20261230-V09",
+                  "appliance": "refrigerator",
+                  "call_status": "answered",
+                  "customer_intent": "unknown",
+                  "preferred_time_slot": null,
+                  "urgency": "normal",
+                  "validation_errors": [],
+                  "assigned_technician": "T01",
+                  "final_status": "confirmed",
+                  "decision_reason": "T01 is qualified for refrigerator and available at the agreed 16:00-18:00 window.",
+                  "kind": "start",
+                  "input": null,
+                  "route": [],
+                  "target": "end",
+                  "reply": "Your visit is confirmed. Window 16:00-18:00.",
+                  "stage": "key"
+                },
+                "outputs": {
+                  "visit_id": "20261230-V09",
+                  "appliance": "refrigerator",
+                  "call_status": "ringing",
+                  "customer_intent": "unknown",
+                  "preferred_time_slot": null,
+                  "urgency": "normal",
+                  "validation_errors": [],
+                  "assigned_technician": "T01",
+                  "final_status": "awaiting_key",
+                  "decision_reason": "Simulation opened.",
+                  "kind": "start",
+                  "input": null,
+                  "route": [
+                    "calling"
+                  ],
+                  "target": "customer",
+                  "reply": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+                  "stage": "key"
+                },
+                "error": null,
+                "child_runs": [
+                  {
+                    "id": "01a2be40-a496-760d-9bf9-fea4edc42bf2",
+                    "trace_id": "01a2be40-a446-7ce4-8366-1379517611d9",
+                    "parent_run_id": "01a2be40-a495-753b-8956-40ba213d2334",
+                    "name": "RunnableCallable",
+                    "run_type": "chain",
+                    "start_time": "2026-12-28T20:03:57.205773+00:00",
+                    "end_time": "2026-12-28T20:03:57.205773+00:00",
+                    "inputs": {
+                      "visit_id": "20261230-V09",
+                      "appliance": "refrigerator",
+                      "call_status": "ringing",
+                      "customer_intent": "unknown",
+                      "preferred_time_slot": null,
+                      "urgency": "normal",
+                      "validation_errors": [],
+                      "assigned_technician": "T01",
+                      "final_status": "awaiting_key",
+                      "decision_reason": "Simulation opened.",
+                      "kind": "start",
+                      "input": null,
+                      "route": [
+                        "calling"
+                      ],
+                      "target": "customer",
+                      "reply": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+                      "stage": "key"
+                    },
+                    "outputs": {},
+                    "error": null,
+                    "child_runs": []
+                  }
+                ]
+              },
+              {
+                "id": "01a2be40-a49c-7797-af67-07de795fb87f",
+                "trace_id": "01a2be40-a446-7ce4-8366-1379517611d9",
+                "parent_run_id": "01a2be40-a47b-776f-9e3f-ba86c5b60989",
+                "name": "customer",
+                "run_type": "chain",
+                "start_time": "2026-12-28T20:03:57.211752+00:00",
+                "end_time": "2026-12-28T20:03:57.213787+00:00",
+                "inputs": {
+                  "visit_id": "20261230-V09",
+                  "appliance": "refrigerator",
+                  "call_status": "ringing",
+                  "customer_intent": "unknown",
+                  "preferred_time_slot": null,
+                  "urgency": "normal",
+                  "validation_errors": [],
+                  "assigned_technician": "T01",
+                  "final_status": "awaiting_key",
+                  "decision_reason": "Simulation opened.",
+                  "kind": "start",
+                  "input": null,
+                  "route": [
+                    "calling"
+                  ],
+                  "target": "customer",
+                  "reply": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+                  "stage": "key"
+                },
+                "outputs": {},
+                "error": "GraphInterrupt((Interrupt(value={'role': 'customer', 'message': 'Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.'}, id='c0b203f19cf0bfb01fb974991601624f', response_schema=None),))",
+                "child_runs": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "01a2be40-a4c3-7ea1-aafd-7a693e6a4d84",
+        "trace_id": "01a2be40-a446-7ce4-8366-1379517611d9",
+        "parent_run_id": "01a2be40-a446-7ce4-8366-1379517611d9",
+        "name": "repair turn",
+        "run_type": "chain",
+        "start_time": "2026-12-28T20:03:57.251109+00:00",
+        "end_time": "2026-12-28T20:03:57.317248+00:00",
+        "inputs": {
+          "visit": "20261230-V09",
+          "kind": "respond",
+          "text": "1",
+          "after": "20261230-V09-trace-63b1478c4b1543e3ac90487e25c1c047-0"
+        },
+        "outputs": {
+          "visit_id": "20261230-V09",
+          "appliance": "refrigerator",
+          "call_status": "answered",
+          "customer_intent": "confirm",
+          "preferred_time_slot": null,
+          "urgency": "normal",
+          "validation_errors": [],
+          "assigned_technician": "T01",
+          "final_status": "collecting",
+          "decision_reason": "Collect repair details before committing.",
+          "kind": "respond",
+          "input": "1",
+          "route": [
+            "customer",
+            "calling",
+            "detail"
+          ],
+          "target": "customer",
+          "reply": "Thanks for confirming. Please share the appliance problem, a nearby landmark and your preferred start and end time.",
+          "stage": "details",
+          "appointment_status": "confirmed",
+          "booking": {
+            "technician_id": "T01",
+            "slot": "16:00-18:00"
+          }
+        },
+        "error": null,
+        "child_runs": [
+          {
+            "id": "01a2be40-a4ce-7318-a295-614c9dd6f41a",
+            "trace_id": "01a2be40-a446-7ce4-8366-1379517611d9",
+            "parent_run_id": "01a2be40-a4c3-7ea1-aafd-7a693e6a4d84",
+            "name": "Repair visit",
+            "run_type": "chain",
+            "start_time": "2026-12-28T20:03:57.262137+00:00",
+            "end_time": "2026-12-28T20:03:57.291231+00:00",
+            "inputs": {
+              "input": {
+                "resume": {
+                  "kind": "respond",
+                  "input": "1"
+                }
+              }
+            },
+            "outputs": {
+              "visit_id": "20261230-V09",
+              "appliance": "refrigerator",
+              "call_status": "answered",
+              "customer_intent": "confirm",
+              "preferred_time_slot": null,
+              "urgency": "normal",
+              "validation_errors": [],
+              "assigned_technician": "T01",
+              "final_status": "collecting",
+              "decision_reason": "Collect repair details before committing.",
+              "kind": "respond",
+              "input": "1",
+              "route": [
+                "customer",
+                "calling",
+                "detail"
+              ],
+              "target": "customer",
+              "reply": "Thanks for confirming. Please share the appliance problem, a nearby landmark and your preferred start and end time.",
+              "stage": "details"
+            },
+            "error": null,
+            "child_runs": [
+              {
+                "id": "01a2be40-a4d1-7105-a9b3-668b19118528",
+                "trace_id": "01a2be40-a446-7ce4-8366-1379517611d9",
+                "parent_run_id": "01a2be40-a4ce-7318-a295-614c9dd6f41a",
+                "name": "customer",
+                "run_type": "chain",
+                "start_time": "2026-12-28T20:03:57.265501+00:00",
+                "end_time": "2026-12-28T20:03:57.265501+00:00",
+                "inputs": {
+                  "visit_id": "20261230-V09",
+                  "appliance": "refrigerator",
+                  "call_status": "ringing",
+                  "customer_intent": "unknown",
+                  "preferred_time_slot": null,
+                  "urgency": "normal",
+                  "validation_errors": [],
+                  "assigned_technician": "T01",
+                  "final_status": "awaiting_key",
+                  "decision_reason": "Simulation opened.",
+                  "kind": "start",
+                  "input": null,
+                  "route": [
+                    "calling"
+                  ],
+                  "target": "customer",
+                  "reply": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+                  "stage": "key"
+                },
+                "outputs": {
+                  "visit_id": "20261230-V09",
+                  "appliance": "refrigerator",
+                  "call_status": "ringing",
+                  "customer_intent": "unknown",
+                  "preferred_time_slot": null,
+                  "urgency": "normal",
+                  "validation_errors": [],
+                  "assigned_technician": "T01",
+                  "final_status": "awaiting_key",
+                  "decision_reason": "Simulation opened.",
+                  "kind": "respond",
+                  "input": "1",
+                  "route": [
+                    "customer"
+                  ],
+                  "target": "calling",
+                  "reply": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+                  "stage": "key"
+                },
+                "error": null,
+                "child_runs": []
+              },
+              {
+                "id": "01a2be40-a4d9-730f-80ca-b6f84d9382de",
+                "trace_id": "01a2be40-a446-7ce4-8366-1379517611d9",
+                "parent_run_id": "01a2be40-a4ce-7318-a295-614c9dd6f41a",
+                "name": "calling",
+                "run_type": "chain",
+                "start_time": "2026-12-28T20:03:57.273201+00:00",
+                "end_time": "2026-12-28T20:03:57.273988+00:00",
+                "inputs": {
+                  "visit_id": "20261230-V09",
+                  "appliance": "refrigerator",
+                  "call_status": "ringing",
+                  "customer_intent": "unknown",
+                  "preferred_time_slot": null,
+                  "urgency": "normal",
+                  "validation_errors": [],
+                  "assigned_technician": "T01",
+                  "final_status": "awaiting_key",
+                  "decision_reason": "Simulation opened.",
+                  "kind": "respond",
+                  "input": "1",
+                  "route": [
+                    "customer"
+                  ],
+                  "target": "calling",
+                  "reply": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+                  "stage": "key"
+                },
+                "outputs": {
+                  "visit_id": "20261230-V09",
+                  "appliance": "refrigerator",
+                  "call_status": "answered",
+                  "customer_intent": "confirm",
+                  "preferred_time_slot": null,
+                  "urgency": "normal",
+                  "validation_errors": [],
+                  "assigned_technician": "T01",
+                  "final_status": "awaiting_key",
+                  "decision_reason": "Simulation opened.",
+                  "kind": "respond",
+                  "input": "1",
+                  "route": [
+                    "customer",
+                    "calling"
+                  ],
+                  "target": "detail",
+                  "reply": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+                  "stage": "details"
+                },
+                "error": null,
+                "child_runs": [
+                  {
+                    "id": "01a2be40-a4da-706d-8a1f-1c5a0e514b3b",
+                    "trace_id": "01a2be40-a446-7ce4-8366-1379517611d9",
+                    "parent_run_id": "01a2be40-a4d9-730f-80ca-b6f84d9382de",
+                    "name": "RunnableCallable",
+                    "run_type": "chain",
+                    "start_time": "2026-12-28T20:03:57.273988+00:00",
+                    "end_time": "2026-12-28T20:03:57.273988+00:00",
+                    "inputs": {
+                      "visit_id": "20261230-V09",
+                      "appliance": "refrigerator",
+                      "call_status": "answered",
+                      "customer_intent": "confirm",
+                      "preferred_time_slot": null,
+                      "urgency": "normal",
+                      "validation_errors": [],
+                      "assigned_technician": "T01",
+                      "final_status": "awaiting_key",
+                      "decision_reason": "Simulation opened.",
+                      "kind": "respond",
+                      "input": "1",
+                      "route": [
+                        "customer",
+                        "calling"
+                      ],
+                      "target": "detail",
+                      "reply": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+                      "stage": "details"
+                    },
+                    "outputs": {},
+                    "error": null,
+                    "child_runs": []
+                  }
+                ]
+              },
+              {
+                "id": "01a2be40-a4e1-76d4-99ca-fefcd440033e",
+                "trace_id": "01a2be40-a446-7ce4-8366-1379517611d9",
+                "parent_run_id": "01a2be40-a4ce-7318-a295-614c9dd6f41a",
+                "name": "detail",
+                "run_type": "chain",
+                "start_time": "2026-12-28T20:03:57.280965+00:00",
+                "end_time": "2026-12-28T20:03:57.281492+00:00",
+                "inputs": {
+                  "visit_id": "20261230-V09",
+                  "appliance": "refrigerator",
+                  "call_status": "answered",
+                  "customer_intent": "confirm",
+                  "preferred_time_slot": null,
+                  "urgency": "normal",
+                  "validation_errors": [],
+                  "assigned_technician": "T01",
+                  "final_status": "awaiting_key",
+                  "decision_reason": "Simulation opened.",
+                  "kind": "respond",
+                  "input": "1",
+                  "route": [
+                    "customer",
+                    "calling"
+                  ],
+                  "target": "detail",
+                  "reply": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+                  "stage": "details"
+                },
+                "outputs": {
+                  "visit_id": "20261230-V09",
+                  "appliance": "refrigerator",
+                  "call_status": "answered",
+                  "customer_intent": "confirm",
+                  "preferred_time_slot": null,
+                  "urgency": "normal",
+                  "validation_errors": [],
+                  "assigned_technician": "T01",
+                  "final_status": "collecting",
+                  "decision_reason": "Collect repair details before committing.",
+                  "kind": "respond",
+                  "input": "1",
+                  "route": [
+                    "customer",
+                    "calling",
+                    "detail"
+                  ],
+                  "target": "customer",
+                  "reply": "Thanks for confirming. Please share the appliance problem, a nearby landmark and your preferred start and end time.",
+                  "stage": "details"
+                },
+                "error": null,
+                "child_runs": [
+                  {
+                    "id": "01a2be40-a4e1-76d4-99ca-fefd79dfe96a",
+                    "trace_id": "01a2be40-a446-7ce4-8366-1379517611d9",
+                    "parent_run_id": "01a2be40-a4e1-76d4-99ca-fefcd440033e",
+                    "name": "RunnableCallable",
+                    "run_type": "chain",
+                    "start_time": "2026-12-28T20:03:57.280965+00:00",
+                    "end_time": "2026-12-28T20:03:57.281492+00:00",
+                    "inputs": {
+                      "visit_id": "20261230-V09",
+                      "appliance": "refrigerator",
+                      "call_status": "answered",
+                      "customer_intent": "confirm",
+                      "preferred_time_slot": null,
+                      "urgency": "normal",
+                      "validation_errors": [],
+                      "assigned_technician": "T01",
+                      "final_status": "collecting",
+                      "decision_reason": "Collect repair details before committing.",
+                      "kind": "respond",
+                      "input": "1",
+                      "route": [
+                        "customer",
+                        "calling",
+                        "detail"
+                      ],
+                      "target": "customer",
+                      "reply": "Thanks for confirming. Please share the appliance problem, a nearby landmark and your preferred start and end time.",
+                      "stage": "details"
+                    },
+                    "outputs": {},
+                    "error": null,
+                    "child_runs": []
+                  }
+                ]
+              },
+              {
+                "id": "01a2be40-a4e8-7587-8748-14f60bb625f3",
+                "trace_id": "01a2be40-a446-7ce4-8366-1379517611d9",
+                "parent_run_id": "01a2be40-a4ce-7318-a295-614c9dd6f41a",
+                "name": "customer",
+                "run_type": "chain",
+                "start_time": "2026-12-28T20:03:57.288402+00:00",
+                "end_time": "2026-12-28T20:03:57.288944+00:00",
+                "inputs": {
+                  "visit_id": "20261230-V09",
+                  "appliance": "refrigerator",
+                  "call_status": "answered",
+                  "customer_intent": "confirm",
+                  "preferred_time_slot": null,
+                  "urgency": "normal",
+                  "validation_errors": [],
+                  "assigned_technician": "T01",
+                  "final_status": "collecting",
+                  "decision_reason": "Collect repair details before committing.",
+                  "kind": "respond",
+                  "input": "1",
+                  "route": [
+                    "customer",
+                    "calling",
+                    "detail"
+                  ],
+                  "target": "customer",
+                  "reply": "Thanks for confirming. Please share the appliance problem, a nearby landmark and your preferred start and end time.",
+                  "stage": "details"
+                },
+                "outputs": {},
+                "error": "GraphInterrupt((Interrupt(value={'role': 'customer', 'message': 'Thanks for confirming. Please share the appliance problem, a nearby landmark and your preferred start and end time.'}, id='8799a033c6a674d6aa02132ce67a269d', response_schema=None),))",
+                "child_runs": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "01a2be40-a505-7d15-9399-7e1475185092",
+        "trace_id": "01a2be40-a446-7ce4-8366-1379517611d9",
+        "parent_run_id": "01a2be40-a446-7ce4-8366-1379517611d9",
+        "name": "repair turn",
+        "run_type": "chain",
+        "start_time": "2026-12-28T20:03:57.317753+00:00",
+        "end_time": "2026-12-28T20:03:57.400855+00:00",
+        "inputs": {
+          "visit": "20261230-V09",
+          "kind": "respond",
+          "text": "Fridge not cooling, near Lotus Gate, 16:00-18:00",
+          "after": "20261230-V09-trace-63b1478c4b1543e3ac90487e25c1c047-1"
+        },
+        "outputs": {
+          "visit_id": "20261230-V09",
+          "appliance": "refrigerator",
+          "call_status": "answered",
+          "customer_intent": "confirm",
+          "preferred_time_slot": "16:00-18:00",
+          "urgency": "normal",
+          "validation_errors": [],
+          "assigned_technician": "T01",
+          "final_status": "confirmed",
+          "decision_reason": "T01 is qualified for refrigerator and available at the agreed 16:00-18:00 window.",
+          "kind": "respond",
+          "input": "Fridge not cooling, near Lotus Gate, 16:00-18:00",
+          "route": [
+            "customer",
+            "calling",
+            "detail",
+            "decision",
+            "schedule"
+          ],
+          "target": "end",
+          "reply": "Your visit is confirmed. Window 16:00-18:00.",
+          "stage": "details",
+          "appointment_status": "confirmed",
+          "booking": {
+            "technician_id": "T01",
+            "slot": "16:00-18:00"
+          }
+        },
+        "error": null,
+        "child_runs": [
+          {
+            "id": "01a2be40-a513-77f7-a7d5-f27173a1fbc6",
+            "trace_id": "01a2be40-a446-7ce4-8366-1379517611d9",
+            "parent_run_id": "01a2be40-a505-7d15-9399-7e1475185092",
+            "name": "Repair visit",
+            "run_type": "chain",
+            "start_time": "2026-12-28T20:03:57.331458+00:00",
+            "end_time": "2026-12-28T20:03:57.379435+00:00",
+            "inputs": {
+              "input": {
+                "resume": {
+                  "kind": "respond",
+                  "input": "Fridge not cooling, near Lotus Gate, 16:00-18:00"
+                }
+              }
+            },
+            "outputs": {
+              "visit_id": "20261230-V09",
+              "appliance": "refrigerator",
+              "call_status": "answered",
+              "customer_intent": "confirm",
+              "preferred_time_slot": "16:00-18:00",
+              "urgency": "normal",
+              "validation_errors": [],
+              "assigned_technician": "T01",
+              "final_status": "confirmed",
+              "decision_reason": "T01 is qualified for refrigerator and available at the agreed 16:00-18:00 window.",
+              "kind": "respond",
+              "input": "Fridge not cooling, near Lotus Gate, 16:00-18:00",
+              "route": [
+                "customer",
+                "calling",
+                "detail",
+                "decision",
+                "schedule"
+              ],
+              "target": "end",
+              "reply": "Your visit is confirmed. Window 16:00-18:00.",
+              "stage": "details"
+            },
+            "error": null,
+            "child_runs": [
+              {
+                "id": "01a2be40-a518-724f-8f9a-e89a57bafa08",
+                "trace_id": "01a2be40-a446-7ce4-8366-1379517611d9",
+                "parent_run_id": "01a2be40-a513-77f7-a7d5-f27173a1fbc6",
+                "name": "customer",
+                "run_type": "chain",
+                "start_time": "2026-12-28T20:03:57.336411+00:00",
+                "end_time": "2026-12-28T20:03:57.336935+00:00",
+                "inputs": {
+                  "visit_id": "20261230-V09",
+                  "appliance": "refrigerator",
+                  "call_status": "answered",
+                  "customer_intent": "confirm",
+                  "preferred_time_slot": null,
+                  "urgency": "normal",
+                  "validation_errors": [],
+                  "assigned_technician": "T01",
+                  "final_status": "collecting",
+                  "decision_reason": "Collect repair details before committing.",
+                  "kind": "respond",
+                  "input": "1",
+                  "route": [
+                    "customer",
+                    "calling",
+                    "detail"
+                  ],
+                  "target": "customer",
+                  "reply": "Thanks for confirming. Please share the appliance problem, a nearby landmark and your preferred start and end time.",
+                  "stage": "details"
+                },
+                "outputs": {
+                  "visit_id": "20261230-V09",
+                  "appliance": "refrigerator",
+                  "call_status": "answered",
+                  "customer_intent": "confirm",
+                  "preferred_time_slot": null,
+                  "urgency": "normal",
+                  "validation_errors": [],
+                  "assigned_technician": "T01",
+                  "final_status": "collecting",
+                  "decision_reason": "Collect repair details before committing.",
+                  "kind": "respond",
+                  "input": "Fridge not cooling, near Lotus Gate, 16:00-18:00",
+                  "route": [
+                    "customer"
+                  ],
+                  "target": "calling",
+                  "reply": "Thanks for confirming. Please share the appliance problem, a nearby landmark and your preferred start and end time.",
+                  "stage": "details"
+                },
+                "error": null,
+                "child_runs": []
+              },
+              {
+                "id": "01a2be40-a51e-70ae-a30b-b9f4bd069bd2",
+                "trace_id": "01a2be40-a446-7ce4-8366-1379517611d9",
+                "parent_run_id": "01a2be40-a513-77f7-a7d5-f27173a1fbc6",
+                "name": "calling",
+                "run_type": "chain",
+                "start_time": "2026-12-28T20:03:57.342032+00:00",
+                "end_time": "2026-12-28T20:03:57.342549+00:00",
+                "inputs": {
+                  "visit_id": "20261230-V09",
+                  "appliance": "refrigerator",
+                  "call_status": "answered",
+                  "customer_intent": "confirm",
+                  "preferred_time_slot": null,
+                  "urgency": "normal",
+                  "validation_errors": [],
+                  "assigned_technician": "T01",
+                  "final_status": "collecting",
+                  "decision_reason": "Collect repair details before committing.",
+                  "kind": "respond",
+                  "input": "Fridge not cooling, near Lotus Gate, 16:00-18:00",
+                  "route": [
+                    "customer"
+                  ],
+                  "target": "calling",
+                  "reply": "Thanks for confirming. Please share the appliance problem, a nearby landmark and your preferred start and end time.",
+                  "stage": "details"
+                },
+                "outputs": {
+                  "visit_id": "20261230-V09",
+                  "appliance": "refrigerator",
+                  "call_status": "answered",
+                  "customer_intent": "confirm",
+                  "preferred_time_slot": null,
+                  "urgency": "normal",
+                  "validation_errors": [],
+                  "assigned_technician": "T01",
+                  "final_status": "collecting",
+                  "decision_reason": "Collect repair details before committing.",
+                  "kind": "respond",
+                  "input": "Fridge not cooling, near Lotus Gate, 16:00-18:00",
+                  "route": [
+                    "customer",
+                    "calling"
+                  ],
+                  "target": "detail",
+                  "reply": "Thanks for confirming. Please share the appliance problem, a nearby landmark and your preferred start and end time.",
+                  "stage": "details"
+                },
+                "error": null,
+                "child_runs": [
+                  {
+                    "id": "01a2be40-a51e-70ae-a30b-b9f5c60ac857",
+                    "trace_id": "01a2be40-a446-7ce4-8366-1379517611d9",
+                    "parent_run_id": "01a2be40-a51e-70ae-a30b-b9f4bd069bd2",
+                    "name": "RunnableCallable",
+                    "run_type": "chain",
+                    "start_time": "2026-12-28T20:03:57.342549+00:00",
+                    "end_time": "2026-12-28T20:03:57.342549+00:00",
+                    "inputs": {
+                      "visit_id": "20261230-V09",
+                      "appliance": "refrigerator",
+                      "call_status": "answered",
+                      "customer_intent": "confirm",
+                      "preferred_time_slot": null,
+                      "urgency": "normal",
+                      "validation_errors": [],
+                      "assigned_technician": "T01",
+                      "final_status": "collecting",
+                      "decision_reason": "Collect repair details before committing.",
+                      "kind": "respond",
+                      "input": "Fridge not cooling, near Lotus Gate, 16:00-18:00",
+                      "route": [
+                        "customer",
+                        "calling"
+                      ],
+                      "target": "detail",
+                      "reply": "Thanks for confirming. Please share the appliance problem, a nearby landmark and your preferred start and end time.",
+                      "stage": "details"
+                    },
+                    "outputs": {},
+                    "error": null,
+                    "child_runs": []
+                  }
+                ]
+              },
+              {
+                "id": "01a2be40-a524-7099-8cd9-3c0a087346a4",
+                "trace_id": "01a2be40-a446-7ce4-8366-1379517611d9",
+                "parent_run_id": "01a2be40-a513-77f7-a7d5-f27173a1fbc6",
+                "name": "detail",
+                "run_type": "chain",
+                "start_time": "2026-12-28T20:03:57.348559+00:00",
+                "end_time": "2026-12-28T20:03:57.351833+00:00",
+                "inputs": {
+                  "visit_id": "20261230-V09",
+                  "appliance": "refrigerator",
+                  "call_status": "answered",
+                  "customer_intent": "confirm",
+                  "preferred_time_slot": null,
+                  "urgency": "normal",
+                  "validation_errors": [],
+                  "assigned_technician": "T01",
+                  "final_status": "collecting",
+                  "decision_reason": "Collect repair details before committing.",
+                  "kind": "respond",
+                  "input": "Fridge not cooling, near Lotus Gate, 16:00-18:00",
+                  "route": [
+                    "customer",
+                    "calling"
+                  ],
+                  "target": "detail",
+                  "reply": "Thanks for confirming. Please share the appliance problem, a nearby landmark and your preferred start and end time.",
+                  "stage": "details"
+                },
+                "outputs": {
+                  "visit_id": "20261230-V09",
+                  "appliance": "refrigerator",
+                  "call_status": "answered",
+                  "customer_intent": "confirm",
+                  "preferred_time_slot": "16:00-18:00",
+                  "urgency": "normal",
+                  "validation_errors": [],
+                  "assigned_technician": "T01",
+                  "final_status": "collecting",
+                  "decision_reason": "Collect repair details before committing.",
+                  "kind": "respond",
+                  "input": "Fridge not cooling, near Lotus Gate, 16:00-18:00",
+                  "route": [
+                    "customer",
+                    "calling",
+                    "detail"
+                  ],
+                  "target": "decision",
+                  "reply": "Thanks for confirming. Please share the appliance problem, a nearby landmark and your preferred start and end time.",
+                  "stage": "details"
+                },
+                "error": null,
+                "child_runs": [
+                  {
+                    "id": "01a2be40-a525-7271-85ae-95a30189b4f1",
+                    "trace_id": "01a2be40-a446-7ce4-8366-1379517611d9",
+                    "parent_run_id": "01a2be40-a524-7099-8cd9-3c0a087346a4",
+                    "name": "extract and validate",
+                    "run_type": "chain",
+                    "start_time": "2026-12-28T20:03:57.349625+00:00",
+                    "end_time": "2026-12-28T20:03:57.351176+00:00",
+                    "inputs": {
+                      "text": "Fridge not cooling, near Lotus Gate, 16:00-18:00",
+                      "intent": "confirm"
+                    },
+                    "outputs": {
+                      "intent": "confirm",
+                      "appliance": "refrigerator",
+                      "problem": "Not cooling",
+                      "landmark": "near Lotus Gate",
+                      "preferred_time": {
+                        "start": "16:00",
+                        "end": "18:00",
+                        "is_ambiguous": false
+                      },
+                      "language": "en",
+                      "urgency": "normal",
+                      "missing_fields": []
+                    },
+                    "error": null,
+                    "child_runs": []
+                  },
+                  {
+                    "id": "01a2be40-a527-7174-9dea-26a7594d9eb0",
+                    "trace_id": "01a2be40-a446-7ce4-8366-1379517611d9",
+                    "parent_run_id": "01a2be40-a524-7099-8cd9-3c0a087346a4",
+                    "name": "RunnableCallable",
+                    "run_type": "chain",
+                    "start_time": "2026-12-28T20:03:57.351176+00:00",
+                    "end_time": "2026-12-28T20:03:57.351833+00:00",
+                    "inputs": {
+                      "visit_id": "20261230-V09",
+                      "appliance": "refrigerator",
+                      "call_status": "answered",
+                      "customer_intent": "confirm",
+                      "preferred_time_slot": "16:00-18:00",
+                      "urgency": "normal",
+                      "validation_errors": [],
+                      "assigned_technician": "T01",
+                      "final_status": "collecting",
+                      "decision_reason": "Collect repair details before committing.",
+                      "kind": "respond",
+                      "input": "Fridge not cooling, near Lotus Gate, 16:00-18:00",
+                      "route": [
+                        "customer",
+                        "calling",
+                        "detail"
+                      ],
+                      "target": "decision",
+                      "reply": "Thanks for confirming. Please share the appliance problem, a nearby landmark and your preferred start and end time.",
+                      "stage": "details"
+                    },
+                    "outputs": {},
+                    "error": null,
+                    "child_runs": []
+                  }
+                ]
+              },
+              {
+                "id": "01a2be40-a52e-74ba-8aae-70ef5528d3cf",
+                "trace_id": "01a2be40-a446-7ce4-8366-1379517611d9",
+                "parent_run_id": "01a2be40-a513-77f7-a7d5-f27173a1fbc6",
+                "name": "decision",
+                "run_type": "chain",
+                "start_time": "2026-12-28T20:03:57.358020+00:00",
+                "end_time": "2026-12-28T20:03:57.358549+00:00",
+                "inputs": {
+                  "visit_id": "20261230-V09",
+                  "appliance": "refrigerator",
+                  "call_status": "answered",
+                  "customer_intent": "confirm",
+                  "preferred_time_slot": "16:00-18:00",
+                  "urgency": "normal",
+                  "validation_errors": [],
+                  "assigned_technician": "T01",
+                  "final_status": "collecting",
+                  "decision_reason": "Collect repair details before committing.",
+                  "kind": "respond",
+                  "input": "Fridge not cooling, near Lotus Gate, 16:00-18:00",
+                  "route": [
+                    "customer",
+                    "calling",
+                    "detail"
+                  ],
+                  "target": "decision",
+                  "reply": "Thanks for confirming. Please share the appliance problem, a nearby landmark and your preferred start and end time.",
+                  "stage": "details"
+                },
+                "outputs": {
+                  "visit_id": "20261230-V09",
+                  "appliance": "refrigerator",
+                  "call_status": "answered",
+                  "customer_intent": "confirm",
+                  "preferred_time_slot": "16:00-18:00",
+                  "urgency": "normal",
+                  "validation_errors": [],
+                  "assigned_technician": "T01",
+                  "final_status": "collecting",
+                  "decision_reason": "Collect repair details before committing.",
+                  "kind": "respond",
+                  "input": "Fridge not cooling, near Lotus Gate, 16:00-18:00",
+                  "route": [
+                    "customer",
+                    "calling",
+                    "detail",
+                    "decision"
+                  ],
+                  "target": "schedule",
+                  "reply": "Thanks for confirming. Please share the appliance problem, a nearby landmark and your preferred start and end time.",
+                  "stage": "details"
+                },
+                "error": null,
+                "child_runs": [
+                  {
+                    "id": "01a2be40-a52e-74ba-8aae-70f0edba5468",
+                    "trace_id": "01a2be40-a446-7ce4-8366-1379517611d9",
+                    "parent_run_id": "01a2be40-a52e-74ba-8aae-70ef5528d3cf",
+                    "name": "RunnableCallable",
+                    "run_type": "chain",
+                    "start_time": "2026-12-28T20:03:57.358549+00:00",
+                    "end_time": "2026-12-28T20:03:57.358549+00:00",
+                    "inputs": {
+                      "visit_id": "20261230-V09",
+                      "appliance": "refrigerator",
+                      "call_status": "answered",
+                      "customer_intent": "confirm",
+                      "preferred_time_slot": "16:00-18:00",
+                      "urgency": "normal",
+                      "validation_errors": [],
+                      "assigned_technician": "T01",
+                      "final_status": "collecting",
+                      "decision_reason": "Collect repair details before committing.",
+                      "kind": "respond",
+                      "input": "Fridge not cooling, near Lotus Gate, 16:00-18:00",
+                      "route": [
+                        "customer",
+                        "calling",
+                        "detail",
+                        "decision"
+                      ],
+                      "target": "schedule",
+                      "reply": "Thanks for confirming. Please share the appliance problem, a nearby landmark and your preferred start and end time.",
+                      "stage": "details"
+                    },
+                    "outputs": {},
+                    "error": null,
+                    "child_runs": []
+                  }
+                ]
+              },
+              {
+                "id": "01a2be40-a534-75b9-93c1-d5980d66281e",
+                "trace_id": "01a2be40-a446-7ce4-8366-1379517611d9",
+                "parent_run_id": "01a2be40-a513-77f7-a7d5-f27173a1fbc6",
+                "name": "schedule",
+                "run_type": "chain",
+                "start_time": "2026-12-28T20:03:57.364106+00:00",
+                "end_time": "2026-12-28T20:03:57.373453+00:00",
+                "inputs": {
+                  "visit_id": "20261230-V09",
+                  "appliance": "refrigerator",
+                  "call_status": "answered",
+                  "customer_intent": "confirm",
+                  "preferred_time_slot": "16:00-18:00",
+                  "urgency": "normal",
+                  "validation_errors": [],
+                  "assigned_technician": "T01",
+                  "final_status": "collecting",
+                  "decision_reason": "Collect repair details before committing.",
+                  "kind": "respond",
+                  "input": "Fridge not cooling, near Lotus Gate, 16:00-18:00",
+                  "route": [
+                    "customer",
+                    "calling",
+                    "detail",
+                    "decision"
+                  ],
+                  "target": "schedule",
+                  "reply": "Thanks for confirming. Please share the appliance problem, a nearby landmark and your preferred start and end time.",
+                  "stage": "details"
+                },
+                "outputs": {
+                  "visit_id": "20261230-V09",
+                  "appliance": "refrigerator",
+                  "call_status": "answered",
+                  "customer_intent": "confirm",
+                  "preferred_time_slot": "16:00-18:00",
+                  "urgency": "normal",
+                  "validation_errors": [],
+                  "assigned_technician": "T01",
+                  "final_status": "confirmed",
+                  "decision_reason": "T01 is qualified for refrigerator and available at the agreed 16:00-18:00 window.",
+                  "kind": "respond",
+                  "input": "Fridge not cooling, near Lotus Gate, 16:00-18:00",
+                  "route": [
+                    "customer",
+                    "calling",
+                    "detail",
+                    "decision",
+                    "schedule"
+                  ],
+                  "target": "end",
+                  "reply": "Your visit is confirmed. Window 16:00-18:00.",
+                  "stage": "details"
+                },
+                "error": null,
+                "child_runs": [
+                  {
+                    "id": "01a2be40-a534-7b46-9519-a8ab23449fc2",
+                    "trace_id": "01a2be40-a446-7ce4-8366-1379517611d9",
+                    "parent_run_id": "01a2be40-a534-75b9-93c1-d5980d66281e",
+                    "name": "transactional allocation",
+                    "run_type": "chain",
+                    "start_time": "2026-12-28T20:03:57.364650+00:00",
+                    "end_time": "2026-12-28T20:03:57.373043+00:00",
+                    "inputs": {},
+                    "outputs": {
+                      "status": "confirmed",
+                      "reason": "T01 is qualified for refrigerator and available at the agreed 16:00-18:00 window."
+                    },
+                    "error": null,
+                    "child_runs": []
+                  },
+                  {
+                    "id": "01a2be40-a53d-7012-932e-cebe7a07c42b",
+                    "trace_id": "01a2be40-a446-7ce4-8366-1379517611d9",
+                    "parent_run_id": "01a2be40-a534-75b9-93c1-d5980d66281e",
+                    "name": "RunnableCallable",
+                    "run_type": "chain",
+                    "start_time": "2026-12-28T20:03:57.373453+00:00",
+                    "end_time": "2026-12-28T20:03:57.373453+00:00",
+                    "inputs": {
+                      "visit_id": "20261230-V09",
+                      "appliance": "refrigerator",
+                      "call_status": "answered",
+                      "customer_intent": "confirm",
+                      "preferred_time_slot": "16:00-18:00",
+                      "urgency": "normal",
+                      "validation_errors": [],
+                      "assigned_technician": "T01",
+                      "final_status": "confirmed",
+                      "decision_reason": "T01 is qualified for refrigerator and available at the agreed 16:00-18:00 window.",
+                      "kind": "respond",
+                      "input": "Fridge not cooling, near Lotus Gate, 16:00-18:00",
+                      "route": [
+                        "customer",
+                        "calling",
+                        "detail",
+                        "decision",
+                        "schedule"
+                      ],
+                      "target": "end",
+                      "reply": "Your visit is confirmed. Window 16:00-18:00.",
+                      "stage": "details"
+                    },
+                    "outputs": {},
+                    "error": null,
+                    "child_runs": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
